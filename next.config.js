@@ -17,6 +17,6 @@ module.exports = {
     ];
   },
   images: {
-    domains: ["cdn.buttercms.com"],
+    domains: ["cdn.buttercms.com", "www.gravatar.com"],
   },
 };

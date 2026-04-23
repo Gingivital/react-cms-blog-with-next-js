@@ -2,10 +2,56 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply text-gray-800 bg-white;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Poppins", "Inter", system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full bg-brand-500 text-white font-semibold text-base shadow-medium hover:bg-brand-600 transition-all duration-200 hover:shadow-glow;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full border-2 border-brand-500 text-brand-600 font-semibold text-base hover:bg-brand-50 transition-all duration-200;
+  }
+  .btn-cta {
+    @apply inline-flex items-center justify-center px-8 py-4 rounded-full bg-mint-500 text-white font-bold text-lg shadow-medium hover:bg-mint-600 transition-all duration-200;
+  }
+  .section-heading {
+    @apply text-3xl md:text-4xl font-bold text-gray-900 tracking-tight;
+    font-family: "Poppins", "Inter", system-ui, sans-serif;
+  }
+  .section-subheading {
+    @apply text-lg text-gray-500 mt-4 max-w-2xl;
+  }
+}
+
 .grayscale {
   filter: grayscale(1);
 }
 
 iframe {
   max-width: 100%;
+}
+
+/* gradient hero background */
+.hero-gradient {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #f0fdf4 100%);
+}
+
+/* subtle card hover lift */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
 }
